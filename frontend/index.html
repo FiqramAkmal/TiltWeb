@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f2efe9" />
+    <meta name="description" content="SISTER6 ESP32-S3 real-time tilt monitoring console" />
+    <title>SISTER6 · Tilt Monitoring Console</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/vendor/three/three.module.js",
+          "three/addons/": "/vendor/three/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar" id="sidebar" aria-label="Primary navigation"></aside>
+      <button class="sidebar-overlay" id="sidebar-overlay" type="button" aria-label="Close navigation"></button>
+
+      <div class="main">
+        <header class="topbar" id="topbar"></header>
+        <div id="banners"></div>
+        <main class="content" id="view" role="main"></main>
+        <footer class="content footer">
+          <span>SISTER6 ESP32-S3 tilt monitoring · Flask + Flask-SocketIO · vanilla ES modules · Three.js + Framer Motion</span>
+          <span class="mono">telemetry, events and commands live in server RAM and reset with the backend</span>
+        </footer>
+      </div>
+    </div>
+
+    <div class="toast-stack" id="toasts" aria-live="polite"></div>
+
+    <!-- Vendored libraries: no build step, no runtime CDN dependency. -->
+    <script src="/vendor/socket.io.min.js"></script>
+    <script src="/vendor/motion/framer-motion.js"></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

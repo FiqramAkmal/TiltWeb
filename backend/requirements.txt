@@ -1,0 +1,6 @@
+# SISTER6 dashboard backend — all data stays in memory, no database driver here.
+Flask>=3.0,<4.0
+Flask-SocketIO>=5.3,<6.0
+Flask-CORS>=4.0,<6.0
+paho-mqtt>=2.0,<3.0
+eventlet>=0.36,<1.0

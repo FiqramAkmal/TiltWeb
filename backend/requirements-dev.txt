@@ -1,0 +1,6 @@
+# Development-only helpers (not needed to run the dashboard).
+-r requirements.txt
+# Pure-python MQTT broker so the stack can be demoed without Mosquitto/Docker.
+amqtt>=0.11
+# SocketIO client used by tests and manual probes.
+python-socketio[client]>=5.11
